@@ -7,16 +7,16 @@
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F6F7F9">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101114">
 <title>AI 비서 초대코드·초대링크</title>
-<meta name="description" content="피클·버드·키링·부이·큐·모모·뮤즈 — 지금 사용 가능한 AI 비서 초대코드와 초대링크를 모아 둔 페이지입니다.">
+<meta name="description" content="피클·버드·키링·부이·큐·모모·뮤즈·클릭 — 지금 사용 가능한 AI 비서 초대코드와 초대링크를 모아 둔 페이지입니다.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AI 비서 초대코드·초대링크">
 <meta property="og:title" content="AI 비서 초대코드·초대링크">
-<meta property="og:description" content="피클·버드·키링·부이·큐·모모·뮤즈 — 지금 사용 가능한 AI 비서 초대코드와 초대링크를 한곳에서 확인하세요.">
+<meta property="og:description" content="피클·버드·키링·부이·큐·모모·뮤즈·클릭 — 지금 사용 가능한 AI 비서 초대코드와 초대링크를 한곳에서 확인하세요.">
 <meta property="og:url" content="https://cshkenser.github.io/ai-invite-board/">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="AI 비서 초대코드·초대링크">
-<meta name="twitter:description" content="피클·버드·키링·부이·큐·모모·뮤즈 — 지금 사용 가능한 AI 비서 초대코드와 초대링크를 한곳에서 확인하세요.">
+<meta name="twitter:description" content="피클·버드·키링·부이·큐·모모·뮤즈·클릭 — 지금 사용 가능한 AI 비서 초대코드와 초대링크를 한곳에서 확인하세요.">
 <link rel="canonical" href="https://cshkenser.github.io/ai-invite-board/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23111214'/%3E%3Ctext x='32' y='43' font-family='system-ui,sans-serif' font-size='30' font-weight='800' text-anchor='middle' fill='%23fff'%3EAI%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -381,7 +381,7 @@ textarea.input{min-height:96px; resize:vertical; line-height:1.5}
 
   var STORAGE_KEY = 'invite_board_items_v1';
   var SVG_NS = 'http://www.w3.org/2000/svg';
-  var DEFAULTS_UPDATED = '2026-12-20T10:05:00+09:00';
+  var DEFAULTS_UPDATED = '2026-12-20T10:24:00+09:00';
   var ADMIN = (function(){
     try{ return new URLSearchParams(window.location.search).get('admin') === '1'; }
     catch(e){ return /[?&]admin=1(?:&|$)/.test(window.location.search); }
@@ -588,6 +588,18 @@ textarea.input{min-height:96px; resize:vertical; line-height:1.5}
         remaining: '30회 남음',
         code: 'JJNS5I',
         url: '',
+        guide: '',
+        status: 'available',
+        updatedAt: now
+      },
+      {
+        id: 'default-click',
+        type: 'link',
+        name: '클릭',
+        desc: '폰 화면을 직접 조작하는 모바일 유즈 AI 비서 · 대기 없이 무료 이용',
+        remaining: '1장 남음',
+        code: '',
+        url: 'https://app.clickapp.io/invite/Ng7OsXJewz5IqWp532NPOA?ch=card_share',
         guide: '',
         status: 'available',
         updatedAt: now
